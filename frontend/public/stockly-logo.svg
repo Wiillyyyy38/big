@@ -1,0 +1,5 @@
+<svg width="220" height="60" viewBox="0 0 220 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="60" height="60" rx="12" fill="#1D4ED8"/>
+  <path d="M16 20H44V28H16V20ZM16 32H40V40H16V32Z" fill="white"/>
+  <text x="74" y="38" font-family="Arial, sans-serif" font-size="30" fill="#0F172A" font-weight="700">Stockly</text>
+</svg>
